@@ -29,9 +29,9 @@ jobs:
             SUBDIRS=$(find ./extracted_project -mindepth 1 -maxdepth 1 -type d)
             COUNT=$(echo "$SUBDIRS" | wc -l)
             if [ "$COUNT" -eq 1 ] && [ -f "$SUBDIRS/settings.gradle.kts" -o -f "$SUBDIRS/settings.gradle" ]; then
-              cp -rn "$SUBDIRS"/* .
+              cp -rf "$SUBDIRS"/* .
             else
-              cp -rn ./extracted_project/* .
+              cp -rf ./extracted_project/* .
             fi
             rm -rf ./extracted_project
           fi
