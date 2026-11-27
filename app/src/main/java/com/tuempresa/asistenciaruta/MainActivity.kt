@@ -140,7 +140,7 @@ fun PantallaMapaYRuta(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var infoRuta by remember { mutableStateOf("Selecciona un destino para calcular transporte público y tráfico") }
-    var origenActual by remember { mutableStateOf(LatLng(19.6345, -99.3067)) } // Default Nicolás Romero / CDMX
+    var origenActual by remember { mutableStateOf(LatLng(19.6345, -99.3067)) }
     var destinoSeleccionado by remember { mutableStateOf<UbicacionEntity?>(null) }
 
     val cameraState = rememberCameraPositionState {
